@@ -60,8 +60,14 @@ yarn run build
 yarn run lint
 ```
 
-##  请作者喝杯咖啡或者建设演示服务器
+##  Vscode安装插件
+- Vetur —— 语法高亮、智能感知、Emmet等  包含格式化功能， Alt+Shift+F （格式化全文），Ctrl+K Ctrl+F（格式化选中代码，两个Ctrl需要同时按着）
+- Ant Design Vue helper 
 
-[捐赠记录](http://ruoyi.ant.zmrit.com/others/donateList)
+## 启动调用
+http://localhost:8000/api/auth/captcha/get
 
-<img src="http://upload.ouliu.net/i/20191021180958e1ek5.png"/>
+http://gateway.com:9527/api/auth/captcha/get
+
+## 官网
+https://www.antdv.com/docs/vue/introduce-cn
