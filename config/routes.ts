@@ -78,6 +78,11 @@ export default [
     path: '/tool',
     routes: [
       {
+        name: '表单构建',
+        path: '/tool/build',
+        component: './Tool/Build',
+      },
+      {
         name: '导入表',
         path: '/tool/gen/import',
         component: './Tool/Gen/import',
